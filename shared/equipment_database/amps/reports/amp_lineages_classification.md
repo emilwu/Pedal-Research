@@ -1,7 +1,8 @@
 # 真空管吉他音箱的三源頭分類
 
-**版本:** 1.0  
+**版本:** 1.1  
 **更新日期:** 2026-12-01（台北時間）  
+**本版變更:** 總表新增「前級管」「後級管」兩欄（只寫已核對的招牌型號；無法確認處標「未查證」，沒有猜測）；新增第 5 節族譜（Mermaid 流程圖）。  
 **性質:** 跨品牌譜系研究筆記。這不是單一器材的規格報告，也沒有對應的 YAML spec。  
 **對應 Page:** [真空管吉他音箱的三源頭分類](https://cursor.com/canvas/store-9ddc8436-6f56-4c38-85ef-f7927268d2a7/c00af342-4043-4b7d-ad8c-8fa3fc5d514d)、[FTR 37 與 Studio Overdrive 比較](https://cursor.com/canvas/store-9ddc8436-6f56-4c38-85ef-f7927268d2a7/0765ac02-b055-448e-a9d0-d41678eaaa15)
 
@@ -28,7 +29,7 @@ Emil 的分類架構（這是他的意見，不是嚴格的電路族譜）：多
 | Beckett | 最可能是 Bad Cat（把握中） | 中 | 找不到名為 Beckett 的真空管音箱廠。Bad Cat 發音較接近；而且 Magnatone 的型號例子裡曾出現 Panther，那是 Bad Cat 的型號，不是 Magnatone 的型號。不以此為確定識別。另有較少見的 Beeter Amplification，公開資料不足，未予分類。Blackstar 英國地址在 Beckett House，那只是樓名。 |
 | Rationis | 未能核對 | 無法判定 | 公開目錄裡找不到這個品牌。不以近音猜測來分類。 |
 
-電話裡另兩台機的名稱訂正（詳見第 8 節）：「Deviation 13 FTR-30 Saver」應為 Divided by 13 FTR 37；「Full Rock」／「Fulltone Studio Overdrive」應為 Two-Rock Studio Overdrive。
+電話裡另兩台機的名稱訂正（詳見第 9 節）：「Deviation 13 FTR-30 Saver」應為 Divided by 13 FTR 37；「Full Rock」／「Fulltone Studio Overdrive」應為 Two-Rock Studio Overdrive。
 
 ---
 
@@ -54,48 +55,146 @@ Emil 的分類架構（這是他的意見，不是嚴格的電路族譜）：多
 
 ---
 
-## 5. 分類總表
+## 5. 族譜
 
-出處欄為「Emil 點名」、「對照增補」、「排行榜」；若同時出現會並列。聽感是一句基本聲底整理，不是完整評測。譜系欄依 Emil 的三源頭架構（意見）。
+這是依 Emil 三源頭架構畫的影響／衍生圖，**不是嚴格電路族譜**。實線是較直接的衍生；虛線是影響或有爭議的連結。節點與連線多的家系（Fender、Marshall）視覺上較大；Hiwatt、Orange、Roland Jazz Chorus、Ampeg 是較小的獨立線，沒有接到三源頭底下。跨譜系品牌用虛線連到多個源頭。Peavey 5150 接到 Marshall 欄是影響關係（把握中），不是直接複刻。
 
-| 品牌 | 譜系 | 出處 | 把握 | 聽感 | 理由 | 代表型號 |
-|---|---|---|---|---|---|---|
-| Fender | Fender（源頭） | 排行榜 | 高 | 溫暖、開闊的美國 clean，headroom 大 | tweed 與 blackface 定義了美國 clean；Bassman 5F6-A 也是 JTM45 的起點 | Deluxe Reverb、Twin Reverb、Bassman、Princeton |
-| Two-Rock | Fender（經 Dumble） | Emil 點名 | 高 | 立體、高 headroom 的 clean；過載端潤澤、觸鍵敏感 | 早期以 Dumble ODS 為底；後來高瓦數 clean 趨向 1950-60 年代 Fender；Burnside 明說是 wide panel tweed | Classic Reverb Signature、Bloomfield Drive、Studio Overdrive、Traditional Clean、Burnside |
-| DSM/Humboldt Dumblifier | Fender（經 Dumble ODS） | Emil 點名 | 高 | 潤澤、中頻突出的 ODS 式過載，清音端開闊 | 全類比模擬 1970 年代 ODS。ODS 起源是改裝 Fender blackface / Bassman，但已長成獨立分支 | The Dumblifier Overdrive Special |
-| Tone King Imperial | Fender | Emil 點名／排行榜 | 高 | Rhythm 清亮如 blackface；Lead 較暖、較早破的 tweed | 原廠說 Rhythm / Lead 可稱為 Blackface 與 Tweed。品牌亦出現在 Guitar World 2026 真空管選 | Imperial MKII、Imperial Tri-tube Preamp、Gremlin |
-| Milkman Sound | Fender 聽感，電路非複刻 | 對照增補 | 高 | 接近 brownface / Princeton 的溫暖 clean，觸鍵敏感 | 外觀與聽感近 Princeton / brownface，但創辦人明說不是複刻；The Amp 是 12AX7 加 Class D | Creamer、The Amp、The Amp 100 |
-| Mesa/Boogie | Fender 起源、獨立分支 | 對照增補／排行榜 | 高 | Mark 線中頻突出、層次多；Rectifier 低頻厚、現代高增益較緊 | 從改 Princeton、塞近 tweed Bassman 起家，加上串接增益後成為 Mark / Rectifier 學校 | Mark 系列、Dual Rectifier、California Tweed 6V6 4:40 |
-| Marshall | Marshall（源頭；歷史上源自 Bassman） | 排行榜 | 高 | 中頻往前的英國式 crunch 到高增益；Plexi 較開闊，JCM800 更緊更兇 | JTM45 以 5F6-A 為底改出，經 Plexi、JMP、JCM800 演化 | JTM45、Plexi Super Lead、JCM800、Studio JTM、DSL |
-| Friedman | Marshall | 對照增補／排行榜 | 高 | 收緊的現代 Plexi：中頻突出、低頻較緊、增益比原版高 | BE 聲道以 1968 年 50W Plexi（Variac / brown sound）為準，加上現代增益與可用的 master | BE-100 / BE-100 Deluxe、Dirty Shirley、Small Box、Runt 20 |
-| Cornford | 偏 Marshall 的英國精品 | 對照增補 | 中高 | 英國搖滾式中頻往前的 crunch，帶晚 1960 年代頭的厚度 | Martin Kidd 設計；Victory RK100 被說是喚起 1960 年代末英國搖滾頭。2013 年停產 | MK50H / MK50H II、RK100、Hellcat、Harlequin |
-| Soldano | Marshall 起源、獨立分支 | 對照增補／排行榜 | 高 | 緊實、飽滿的美國高增益，中頻突出、延音長 | 從改 Marshall 起家，但 SLO-100 用新的五級前級，成為美國高增益一派標章 | SLO-100、SLO-30 |
-| Bogner | Marshall 起源、獨立分支 | 對照增補 | 高 | 清晰、層次分明的高增益，中頻在、不糊 | 從改 Marshall 起家，後來 Ecstasy 已是自己的設計 | Ecstasy 101B、Shiva、Überschall |
-| Diezel | Marshall 起源、獨立分支 | 對照增補／排行榜 | 高 | 緊、現代、高 headroom 的德國高增益，分離度高 | 1980 年代改 Marshall，1994 年 VH4 改走四聲道新構；Herbert 更是空白紙設計 | VH4、Herbert、D-Moll |
-| Vox | Vox（源頭） | 排行榜 | 高 | 鐘鳴（chime）、EL84 的閃亮中高頻，帶 cathode-biased 壓縮 | AC15 / AC30 Top Boost、EL84、cathode-biased，以 chime 著稱 | AC15 C1、AC30 |
-| Matchless | Vox | 對照增補 | 高 | 比 AC30 更結實的 chime，中頻清楚、破音甜 | DC-30 從 AC30 出發：EL84、cathode-biased，Channel 1 近似改過的 Top Boost | DC-30、Lightning |
-| Bad Cat（通話裡可能是 Beckett） | 跨譜系（起源近 Vox / Matchless） | Emil 點名 | 中 | 早期偏 Vox 式 chime；後期可跨到美國暖 clean 與英國濃破音 | 找不到 Beckett 這家廠。若確實是 Bad Cat：早期由 Matchless 的 Mark Sampson 設計，走 EL84 / AC30 系；後來如 Panther 並有美國與英國聲道 | Black Cat、Cub、Panther（已停產） |
-| Victory Amps | 跨譜系（三系都有） | Emil 點名／排行榜 | 高 | 依型號而異：Sheriff 偏 Plexi 中頻，Copper 偏 chime，Duchess 偏加州 clean | Sheriff 走 Plexi；Copper 走 Vox AC；Duchess 偏加州式 clean；Kraken 偏現代高增益 | Sheriff、VC35 The Copper、V40 The Duchess、The Jack、VX The Kraken |
-| Divided by 13 | 跨譜系（American / UK） | Emil 點名 | 高 | American 彈跳清音；UK 偏 JTM / Plexi 式諧波與壓縮 | 原廠標 Voice: American 或 UK。AMW 39（EL34）對標 1960 中期至 1980 中期英國音箱 | AMW 39、BTR 23、CJ11、FTR 37、CCC 9/15、JRT 9/15、BW 1969 |
-| Magnatone | 跨譜系 | Emil 點名 | 高 | Traditional 溫暖清晰，以真 vibrato 為招牌；Master 較英國、動態較大 | Traditional 線是美國式 combo，並以真實音高變調 vibrato 與 Fender 震音（實為 tremolo）區隔；Master Collection 原廠明說是英國靈感的 EL84 / EL34 | Twilighter、Panoramic Stereo、Super Fifty-Nine M-80、Super Fifteen、Baby M-80 |
-| Suhr | 跨譜系 | 對照增補 | 高 | 依型號跨英美：Badger 可 chime 或偏 Marshall，Hombre 偏暖的 brownface | Badger 走英國 EL84 / EL34；SL67/SL68 以 Super Lead 為靈感；PT15 標 American / British；Hombre 向 brownface Deluxe 致敬 | Badger、PT15 I.R.、SL67 / SL68、Hombre |
-| Blackstar | 跨譜系 | 排行榜 | 高 | ISF 可從美國緊實清音掃到英國中頻；整體現代、好用 | 前 Marshall 設計階層創辦；ISF 可在美國與英國聲線之間掃描 | HT-1R MKIII、HT-5R、St. James 6L6 |
-| Peavey | 跨譜系 | 排行榜 | 中高 | Classic 偏暖的美國管機；6505 / Invective 緊、攻擊性強 | Classic 系列偏美國管機；5150 / 6505 / Invective 走現代美國高增益 | Classic 30、5150、6505、Invective 120 |
-| PRS | 跨譜系 | 排行榜 | 中 | Archon / MT15 緊實現代高增益；DG / HXDA 偏復古、較暖 | 2009 年起做箱。Archon / MT15 偏美國高增益；DG Custom、HXDA 被標為復古聲線 | Archon、MT15、Sonzera、DG Custom、HXDA |
-| Laney | 跨譜系（偏英國高增益） | 排行榜 | 中 | 比 Marshall 更厚、增益更高，中低頻重量偏金屬與 doom | MetalShout 說聽感近 Marshall 與 Orange，但增益更多；Iommi / Ironheart 走金屬與 doom | Ironheart、Cub-Super12、Iommi 簽名系列 |
-| Roland JC-22 | 不套三系 | Emil 點名／排行榜 | 高 | 乾淨、穩定、高 headroom 的電晶體立體聲 chorus clean | 電晶體 Jazz Chorus，不是真空管譜系。Roland 出現在通用品牌榜 | JC-22（始祖 JC-120） |
-| Orange | 不套三系（獨立英國聲線） | 排行榜 | 高 | 厚、帶毛邊、低頻突出，中頻飽滿 | 1968 年倫敦起家。厚、毛、低頻突出，常被說與 Marshall 不同 | Rockerverb 50 MKIII、Dual Terror、Tiny Terror |
-| Hiwatt | 不套三系（英國高 headroom） | 排行榜 | 高 | 又響又乾淨、極高 headroom，破音來得晚 | DR103 要開得非常響才破音，是 The Who、Gilmour 那種又響又乾淨的英國線 | DR103 Custom 100、Super-Hi 33 |
-| EVH | 不套三系（現代美國高增益） | 排行榜 | 高 | 緊、亮、現代美國高增益，低頻收、攻擊力強 | 從 Peavey 5150 續起，2007 年起由 Fender 旗下 EVH 推 5150 III | 5150 III、Iconic |
-| Randall | 不套三系 | 排行榜 | 中 | 電晶體線偏鋒利金屬高增益；RD 管機線同樣偏緊、偏現代 | 成名於 Dimebag 的電晶體金屬聲；現行亦有 RD 系列真空管高增益頭 | RG100ES（電晶體）、RD45H |
-| Ampeg | 不套三系（貝斯為主） | 排行榜 | 高 | 厚實、低頻突出的貝斯聲，不屬吉他三源頭聽感 | 以貝斯箱為主軸，不屬吉他三源頭架構 | SVT-CL、Portaflex B-15 |
-| 「Rationis」 | 無法分類 | Emil 點名 | 無法判定 | — | 查不到這個名字的精品音箱廠。不作猜測分類 | — |
+```mermaid
+flowchart TB
+  classDef fender fill:#f8f4e8,stroke:#8a6d3b,stroke-width:2px
+  classDef marshall fill:#f3e8e8,stroke:#8b3a3a,stroke-width:2px
+  classDef vox fill:#e8eef8,stroke:#3a5a8b,stroke-width:2px
+  classDef other fill:#eeeeee,stroke:#666666,stroke-width:1.5px
+  classDef origin stroke-width:3px
+
+  Fender["Fender<br/>1946；tweed 1950s"]
+  Bassman["Bassman 5F6-A<br/>約 1957"]
+  BF["blackface AB763<br/>1963–65"]
+  Dumble["Dumble ODS<br/>1970s"]
+  TwoRock["Two-Rock<br/>1999"]
+  Dumblifier["Dumblifier<br/>類比模擬"]
+  Mesa["Mesa/Boogie<br/>1969 起"]
+  Mark["Mark 系列"]
+  Recto["Rectifier<br/>1992"]
+  TK["Tone King Imperial"]
+  Milkman["Milkman<br/>聽感近 Fender，非複刻"]
+  MagTrad["Magnatone Traditional<br/>同代美國線"]
+
+  JTM["Marshall JTM45<br/>1962；源自 Bassman"]
+  Plexi["Plexi Super Lead<br/>1966"]
+  JCM["JCM800<br/>1981"]
+  Soldano["Soldano SLO<br/>1987"]
+  Friedman["Friedman"]
+  Bogner["Bogner"]
+  Diezel["Diezel VH4<br/>1994"]
+  Cornford["Cornford<br/>1997–2013"]
+  Sheriff["Victory Sheriff"]
+  P5150["Peavey 5150<br/>1992；影響待議／把握中"]
+  EVH["EVH 5150 III<br/>2007"]
+  Blackstar["Blackstar<br/>2007"]
+
+  Vox["Vox AC15 / AC30<br/>1958–59"]
+  Matchless["Matchless DC-30<br/>1989"]
+  BadCat["Bad Cat<br/>約 2000"]
+  Copper["Victory Copper"]
+  Badger["Suhr Badger"]
+
+  Hiwatt["Hiwatt<br/>1966；獨立英國"]
+  Orange["Orange<br/>1968；獨立英國"]
+  JC["Roland Jazz Chorus<br/>1975；電晶體"]
+  Ampeg["Ampeg<br/>貝斯為主"]
+
+  Duchess["Victory Duchess"]
+  MagMaster["Magnatone Master"]
+  D13["Divided by 13<br/>American / UK"]
+  SL67["Suhr SL67"]
+
+  Fender --> Bassman
+  Fender --> BF
+  Bassman -.->|衍生／歷史源流| JTM
+  BF --> Dumble
+  Dumble --> TwoRock
+  Dumble --> Dumblifier
+  BF --> Mesa
+  Mesa --> Mark
+  Mesa --> Recto
+  BF -.-> TK
+  Fender -.->|創辦人明說非複刻| Milkman
+  Fender -.->|同代美國線，非 Fender 複刻| MagTrad
+  JTM --> Plexi
+  Plexi --> JCM
+  JCM --> Soldano
+  Plexi --> Friedman
+  JCM -.-> Bogner
+  JCM --> Diezel
+  Plexi -.-> Cornford
+  Cornford --> Sheriff
+  JCM -.->|影響，把握中| P5150
+  P5150 --> EVH
+  JCM -.-> Blackstar
+  Vox --> Matchless
+  Matchless --> BadCat
+  Vox -.-> Copper
+  Vox -.-> Badger
+  BF -.-> Duchess
+  Plexi -.-> MagMaster
+  BF -.-> D13
+  JTM -.-> D13
+  Plexi --> SL67
+
+  class Fender,Bassman,BF,Dumble,Mesa,TwoRock,Dumblifier,Mark,Recto,TK,Milkman,MagTrad,Duchess fender
+  class JTM,Plexi,JCM,Soldano,Friedman,Bogner,Diezel,Cornford,Sheriff,P5150,Blackstar,MagMaster,SL67 marshall
+  class Vox,Matchless,BadCat,Copper,Badger vox
+  class Hiwatt,Orange,JC,Ampeg,D13,EVH other
+  class Fender,JTM,Vox origin
+```
+
+Fender 與 Marshall 這兩支看起來最大，是因為後代最多：Bassman 5F6-A 分出 JTM45，再經 Plexi、JCM800 長出 Soldano、Friedman、Diezel 等；blackface 則分出 Dumble 與 Mesa。Vox 一支中等。完整品牌清單見第 6 節總表。
 
 ---
 
-## 6. Emil 點名的品牌（詳細）
+## 6. 分類總表
 
-### 6.1 Two-Rock（通話裡的 Turok）
+出處欄為「Emil 點名」、「對照增補」、「排行榜」；若同時出現會並列。聽感是一句基本聲底整理，不是完整評測。譜系欄依 Emil 的三源頭架構（意見）。「前級管」「後級管」只寫已核對的招牌型號；寫「未查證」表示公開原廠頁或手冊無法確認（或來源互相衝突），沒有猜測。電晶體或 Class D 會直接註明。本表這兩欄合計有 17 格含「未查證」。
+
+| 品牌 | 譜系 | 出處 | 把握 | 聽感 | 理由 | 代表型號 | 前級管 | 後級管 |
+|---|---|---|---|---|---|---|---|---|
+| Fender | Fender（源頭） | 排行榜 | 高 | 溫暖、開闊的美國 clean，headroom 大 | tweed 與 blackface 定義了美國 clean；Bassman 5F6-A 也是 JTM45 的起點 | Deluxe Reverb、Twin Reverb、Bassman、Princeton | Deluxe Reverb 4×12AX7+2×12AT7；Twin Reverb 同；Bassman 3×12AX7；Princeton Reverb 2×12AX7+1×12AT7 | Deluxe Reverb 2×6V6；Twin Reverb 4×6L6；Bassman 2×6L6；Princeton 2×6V6 |
+| Two-Rock | Fender（經 Dumble） | Emil 點名 | 高 | 立體、高 headroom 的 clean；過載端潤澤、觸鍵敏感 | 早期以 Dumble ODS 為底；後來高瓦數 clean 趨向 1950-60 年代 Fender；Burnside 明說是 wide panel tweed | Classic Reverb Signature、Bloomfield Drive、Studio Overdrive、Traditional Clean、Burnside | Classic Reverb Signature 4×12AX7+1×12AT7；Bloomfield Drive 4×12AX7+1×12AT7；Studio Overdrive 4×12AX7；Burnside 1×12AY7+1×12AX7 | Classic Reverb：100/50W 4×6L6、50W 2×6L6、40/20W 4×6V6；Studio Overdrive 2×6L6；Burnside 2×6L6 |
+| DSM/Humboldt Dumblifier | Fender（經 Dumble ODS） | Emil 點名 | 高 | 潤澤、中頻突出的 ODS 式過載，清音端開闊 | 全類比模擬 1970 年代 ODS。ODS 起源是改裝 Fender blackface / Bassman，但已長成獨立分支 | The Dumblifier Overdrive Special | 無真空管（全類比電晶體模擬） | 無（非管機後級） |
+| Tone King Imperial | Fender | Emil 點名／排行榜 | 高 | Rhythm 清亮如 blackface；Lead 較暖、較早破的 tweed | 原廠說 Rhythm / Lead 可稱為 Blackface 與 Tweed。品牌亦出現在 Guitar World 2026 真空管選 | Imperial MKII、Imperial Tri-tube Preamp、Gremlin | Imperial MKII 4×12AX7+1×12AT7；Tri-tube Preamp 3×12AX7；Gremlin 2×12AX7 | Imperial MKII 2×6V6；Tri-tube Preamp 無（零瓦相位反轉）；Gremlin 1×KT66 |
+| Milkman Sound | Fender 聽感，電路非複刻 | 對照增補 | 高 | 接近 brownface / Princeton 的溫暖 clean，觸鍵敏感 | 外觀與聽感近 Princeton / brownface，但創辦人明說不是複刻；The Amp 是 12AX7 加 Class D | Creamer、The Amp、The Amp 100 | The Amp / The Amp 100 1×12AX7；Creamer 未查證 | The Amp / The Amp 100 為 Class D；Creamer 2×6V6（可換 2×6L6） |
+| Mesa/Boogie | Fender 起源、獨立分支 | 對照增補／排行榜 | 高 | Mark 線中頻突出、層次多；Rectifier 低頻厚、現代高增益較緊 | 從改 Princeton、塞近 tweed Bassman 起家，加上串接增益後成為 Mark / Rectifier 學校 | Mark 系列、Dual Rectifier、California Tweed 6V6 4:40 | Mark IIC+ / Dual Rectifier 5×12AX7；Mark V 7×12AX7；California Tweed 5×12AX7+1×12AT7 | Mark IIC+ / Dual Rectifier / Mark V 4×6L6；California Tweed 4×6V6 |
+| Marshall | Marshall（源頭；歷史上源自 Bassman） | 排行榜 | 高 | 中頻往前的英國式 crunch 到高增益；Plexi 較開闊，JCM800 更緊更兇 | JTM45 以 5F6-A 為底改出，經 Plexi、JMP、JCM800 演化 | JTM45、Plexi Super Lead、JCM800、Studio JTM、DSL | JTM45 / Plexi Super Lead / JCM800 / Studio JTM 3×ECC83；DSL40 / DSL100 4×ECC83 | JTM45 2×5881 或 KT66；Plexi Super Lead 4×EL34；JCM800 50W 2×EL34、100W 4×EL34；Studio JTM 2×5881；DSL40 2×EL34、DSL100 4×EL34 |
+| Friedman | Marshall | 對照增補／排行榜 | 高 | 收緊的現代 Plexi：中頻突出、低頻較緊、增益比原版高 | BE 聲道以 1968 年 50W Plexi（Variac / brown sound）為準，加上現代增益與可用的 master | BE-100 / BE-100 Deluxe、Dirty Shirley、Small Box、Runt 20 | BE-100 Deluxe 5×12AX7；Dirty Shirley / Small Box / Runt 20 3×12AX7 | BE-100 Deluxe 4×EL34；Dirty Shirley 2×5881；Small Box 2×EL34；Runt 20 2×EL84 |
+| Cornford | 偏 Marshall 的英國精品 | 對照增補 | 中高 | 英國搖滾式中頻往前的 crunch，帶晚 1960 年代頭的厚度 | Martin Kidd 設計；Victory RK100 被說是喚起 1960 年代末英國搖滾頭。2013 年停產 | MK50H / MK50H II、RK100、Hellcat、Harlequin | 未查證 | 未查證 |
+| Soldano | Marshall 起源、獨立分支 | 對照增補／排行榜 | 高 | 緊實、飽滿的美國高增益，中頻突出、延音長 | 從改 Marshall 起家，但 SLO-100 用新的五級前級，成為美國高增益一派標章 | SLO-100、SLO-30 | SLO-100 / SLO-30 5×12AX7 | SLO-100 4×5881/6L6；SLO-30 2×5881/6L6 |
+| Bogner | Marshall 起源、獨立分支 | 對照增補 | 高 | 清晰、層次分明的高增益，中頻在、不糊 | 從改 Marshall 起家，後來 Ecstasy 已是自己的設計 | Ecstasy 101B、Shiva、Überschall | 未查證 | 未查證 |
+| Diezel | Marshall 起源、獨立分支 | 對照增補／排行榜 | 高 | 緊、現代、高 headroom 的德國高增益，分離度高 | 1980 年代改 Marshall，1994 年 VH4 改走四聲道新構；Herbert 更是空白紙設計 | VH4、Herbert、D-Moll | D-Moll 6×12AX7；VH4 7×12AX7；Herbert 5×12AX7 | D-Moll 4×KT77；VH4 4×EL34（可換 6L6 等）；Herbert 6×KT77 |
+| Vox | Vox（源頭） | 排行榜 | 高 | 鐘鳴（chime）、EL84 的閃亮中高頻，帶 cathode-biased 壓縮 | AC15 / AC30 Top Boost、EL84、cathode-biased，以 chime 著稱 | AC15 C1、AC30 | AC15 C1 / AC30 Custom 3×ECC83/12AX7 | AC15 C1 2×EL84；AC30 Custom 4×EL84 |
+| Matchless | Vox | 對照增補 | 高 | 比 AC30 更結實的 chime，中頻清楚、破音甜 | DC-30 從 AC30 出發：EL84、cathode-biased，Channel 1 近似改過的 Top Boost | DC-30、Lightning | DC-30 3×12AX7+1×EF86；Lightning 3×12AX7 | DC-30 4×EL84；Lightning 2×EL84 |
+| Bad Cat（通話裡可能是 Beckett） | 跨譜系（起源近 Vox / Matchless） | Emil 點名 | 中 | 早期偏 Vox 式 chime；後期可跨到美國暖 clean 與英國濃破音 | 找不到 Beckett 這家廠。若確實是 Bad Cat：早期由 Matchless 的 Mark Sampson 設計，走 EL84 / AC30 系；後來如 Panther 並有美國與英國聲道 | Black Cat、Cub、Panther（已停產） | 現行 Black Cat / Cub 15 3×12AX7；Panther 未查證（公開來源支數不一致） | 現行 Black Cat / Cub 2×EL84；Panther 4×6V6 |
+| Victory Amps | 跨譜系（三系都有） | Emil 點名／排行榜 | 高 | 依型號而異：Sheriff 偏 Plexi 中頻，Copper 偏 chime，Duchess 偏加州 clean | Sheriff 走 Plexi；Copper 走 Vox AC；Duchess 偏加州式 clean；Kraken 偏現代高增益 | Sheriff、VC35 The Copper、V40 The Duchess、The Jack、VX The Kraken | Sheriff 22 4×ECC83；VC35 The Copper 2×ECC83+1×EF184；V40 Duchess 3×ECC83；V30 The Jack / VX Kraken 4×ECC83 | Sheriff 22 2×EL84；VC35 4×EL84；V40 2×EL34（可換 6L6）；V30 / VX 2×6L6（可換 EL34） |
+| Divided by 13 | 跨譜系（American / UK） | Emil 點名 | 高 | American 彈跳清音；UK 偏 JTM / Plexi 式諧波與壓縮 | 原廠標 Voice: American 或 UK。AMW 39（EL34）對標 1960 中期至 1980 中期英國音箱 | AMW 39、BTR 23、CJ11、FTR 37、CCC 9/15、JRT 9/15、BW 1969 | FTR 37：12AX7、12AT7、5879（官網未列支數）；AMW 39：12AX7（支數未查證）；其餘未查證 | FTR 37 4×6V6；AMW 39 2×EL34；其餘未查證 |
+| Magnatone | 跨譜系 | Emil 點名 | 高 | Traditional 溫暖清晰，以真 vibrato 為招牌；Master 較英國、動態較大 | Traditional 線是美國式 combo，並以真實音高變調 vibrato 與 Fender 震音（實為 tremolo）區隔；Master Collection 原廠明說是英國靈感的 EL84 / EL34 | Twilighter、Panoramic Stereo、Super Fifty-Nine M-80、Super Fifteen、Baby M-80 | Twilighter 4×12AX7+1×12AU7；Super Fifty-Nine M-80 4×12AX7；Super Fifteen / Baby M-80 3×12AX7；Panoramic Stereo 未查證 | Twilighter 2×6V6；Super Fifty-Nine M-80 2×EL34；Super Fifteen 2×EL84；Baby M-80 2×6AQ5/6005；Panoramic Stereo 未查證 |
+| Suhr | 跨譜系 | 對照增補 | 高 | 依型號跨英美：Badger 可 chime 或偏 Marshall，Hombre 偏暖的 brownface | Badger 走英國 EL84 / EL34；SL67/SL68 以 Super Lead 為靈感；PT15 標 American / British；Hombre 向 brownface Deluxe 致敬 | Badger、PT15 I.R.、SL67 / SL68、Hombre | Badger 18/30/35、SL67 MkII、Hombre 皆 3×12AX7；PT15 5×12AX7 | Badger 18 2×EL84；Badger 30 2×EL34；Badger 35 4×EL84；PT15 2×6V6；SL67 MkII 2×EL34；Hombre 2×6V6 |
+| Blackstar | 跨譜系 | 排行榜 | 高 | ISF 可從美國緊實清音掃到英國中頻；整體現代、好用 | 前 Marshall 設計階層創辦；ISF 可在美國與英國聲線之間掃描 | HT-1R MKIII、HT-5R、St. James 6L6 | HT-1R MKIII / HT-5R MKIII 1×ECC83；St. James 50 6L6 2×ECC83 | HT-1R MKIII 1×ECC82；HT-5R MKIII 1×12BH7；St. James 50 6L6 2×6L6 |
+| Peavey | 跨譜系 | 排行榜 | 中高 | Classic 偏暖的美國管機；6505 / Invective 緊、攻擊性強 | Classic 系列偏美國管機；5150 / 6505 / Invective 走現代美國高增益 | Classic 30、5150、6505、Invective 120 | Classic 30 3×12AX7；5150 / 6505 5×12AX7；Invective 120 6×12AX7 | Classic 30 4×EL84；5150 / 6505 / Invective 120 4×6L6GC |
+| PRS | 跨譜系 | 排行榜 | 中 | Archon / MT15 緊實現代高增益；DG / HXDA 偏復古、較暖 | 2009 年起做箱。Archon / MT15 偏美國高增益；DG Custom、HXDA 被標為復古聲線 | Archon、MT15、Sonzera、DG Custom、HXDA | Archon 50 / MT15 6×12AX7；Sonzera 20 4×12AX7；DG Custom 30 3×12AX7+1×12AT7；HXDA 未查證 | Archon 50 2×6CA7；MT15 2×6L6；Sonzera 20 2×5881/6L6；DG Custom 30 4×6P14P-EV/7189；HXDA 未查證 |
+| Laney | 跨譜系（偏英國高增益） | 排行榜 | 中 | 比 Marshall 更厚、增益更高，中低頻重量偏金屬與 doom | MetalShout 說聽感近 Marshall 與 Orange，但增益更多；Iommi / Ironheart 走金屬與 doom | Ironheart、Cub-Super12、Iommi 簽名系列 | Cub-Super12 3×12AX7；Ironheart 頭 4×ECC83；Iommi 未查證 | Cub-Super12 2×EL84；Ironheart 頭為 6L6（可換 EL34）；Iommi 未查證 |
+| Roland JC-22 | 不套三系 | Emil 點名／排行榜 | 高 | 乾淨、穩定、高 headroom 的電晶體立體聲 chorus clean | 電晶體 Jazz Chorus，不是真空管譜系。Roland 出現在通用品牌榜 | JC-22（始祖 JC-120） | 電晶體（無真空管） | 電晶體（無真空管） |
+| Orange | 不套三系（獨立英國聲線） | 排行榜 | 高 | 厚、帶毛邊、低頻突出，中頻飽滿 | 1968 年倫敦起家。厚、毛、低頻突出，常被說與 Marshall 不同 | Rockerverb 50 MKIII、Dual Terror、Tiny Terror | Rockerverb 50 MKIII 4×ECC83+2×ECC81；Dual Terror 4×ECC83；Tiny Terror 2×ECC83 | Rockerverb 50 MKIII 2×EL34；Dual Terror 4×EL84；Tiny Terror 2×EL84 |
+| Hiwatt | 不套三系（英國高 headroom） | 排行榜 | 高 | 又響又乾淨、極高 headroom，破音來得晚 | DR103 要開得非常響才破音，是 The Who、Gilmour 那種又響又乾淨的英國線 | DR103 Custom 100、Super-Hi 33 | DR103 未查證（來源有 4×ECC83 與 3×ECC83+1×ECC81 兩種說法）；Super-Hi 33 4×ECC83 | DR103 Custom 100 4×EL34；Super-Hi 33 2×6V6 |
+| EVH | 不套三系（現代美國高增益） | 排行榜 | 高 | 緊、亮、現代美國高增益，低頻收、攻擊力強 | 從 Peavey 5150 續起，2007 年起由 Fender 旗下 EVH 推 5150 III | 5150 III、Iconic | 5150III 100W 8×ECC83/12AX7；Iconic 80W 2×ECC83 | 5150III 100W 4×6L6；Iconic 80W 4×6L6 |
+| Randall | 不套三系 | 排行榜 | 中 | 電晶體線偏鋒利金屬高增益；RD 管機線同樣偏緊、偏現代 | 成名於 Dimebag 的電晶體金屬聲；現行亦有 RD 系列真空管高增益頭 | RG100ES（電晶體）、RD45H | RG100ES 電晶體（無真空管）；RD45H 4×12AX7 | RG100ES 電晶體；RD45H 2×6L6 |
+| Ampeg | 不套三系（貝斯為主） | 排行榜 | 高 | 厚實、低頻突出的貝斯聲，不屬吉他三源頭聽感 | 以貝斯箱為主軸，不屬吉他三源頭架構 | SVT-CL、Portaflex B-15 | SVT-CL 2×12AX7；Portaflex / Heritage B-15 3×6SL7 | SVT-CL 6×6550；Portaflex / Heritage B-15 2×6L6GC |
+| 「Rationis」 | 無法分類 | Emil 點名 | 無法判定 | — | 查不到這個名字的精品音箱廠。不作猜測分類 | — | 未查證 | 未查證 |
+
+---
+
+## 7. Emil 點名的品牌（詳細）
+
+### 7.1 Two-Rock（通話裡的 Turok）
 
 - **譜系（Emil 架構，意見）：** Fender，經 Dumble 這條分支
 - **把握：** 高
@@ -104,18 +203,18 @@ Emil 的分類架構（這是他的意見，不是嚴格的電路族譜）：多
 
 Two-Rock 於 1999 年在美國加州由 Bill Krinard 與 Joe Mloganoski 創辦。早期模型以 Dumble ODS 為底，但加上 spring reverb 與 effects loop。Dumble ODS 又從 Fender blackface / Bassman 改裝起家，所以在 Emil 的架構裡可歸 Fender 系，但中間還經過 Dumble 這條獨立分支。
 
-後來越來越強調高瓦數、高 headroom 的 clean，方向接近 1950-60 年代 Fender。Eli Lester 說目標是做出「最大、最有立體感的 clean 音箱」。Burnside 明說是「傳奇 wide panel tweed 電路」的 Two-Rock 版本。Studio Overdrive（2026 年 NAMM 推出）是較小台的 Dumble 式 cascading 平台，見第 8 節。
+後來越來越強調高瓦數、高 headroom 的 clean，方向接近 1950-60 年代 Fender。Eli Lester 說目標是做出「最大、最有立體感的 clean 音箱」。Burnside 明說是「傳奇 wide panel tweed 電路」的 Two-Rock 版本。Studio Overdrive（2026 年 NAMM 推出）是較小台的 Dumble 式 cascading 平台，見第 9 節。
 
-### 6.2 Divided by 13（通話裡的 Deviation 13）
+### 7.2 Divided by 13（通話裡的 Deviation 13）
 
 - **譜系（Emil 架構，意見）：** 跨譜系：American（偏 Fender）與 UK（偏 Marshall）
 - **把握：** 高
 - **聽感：** American 彈跳清音；UK 偏 JTM / Plexi 式諧波與壓縮
 - **代表型號：** AMW 39、BTR 23、CJ11、FTR 37、CCC 9/15、JRT 9/15、BW 1969
 
-官網為各模型標 Voice: American、UK，或兩者。AMW 39 是 39W、2xEL34 的 UK 模型，靈感來自 1960 中期到 1980 中期英國音箱，對應 Marshall 從 Plexi 到 JCM 的年代，而不是 AC30。CJ11 是 6V6、Class A 的 American 模型。原廠沒有把 EL84 模型明說成 Vox，這裡不強行歸進 Vox 系。2024 年起由 Two-Rock 團隊在 Rohnert Park 生產。FTR 37 詳見第 8 節。
+官網為各模型標 Voice: American、UK，或兩者。AMW 39 是 39W、2xEL34 的 UK 模型，靈感來自 1960 中期到 1980 中期英國音箱，對應 Marshall 從 Plexi 到 JCM 的年代，而不是 AC30。CJ11 是 6V6、Class A 的 American 模型。原廠沒有把 EL84 模型明說成 Vox，這裡不強行歸進 Vox 系。2024 年起由 Two-Rock 團隊在 Rohnert Park 生產。FTR 37 詳見第 9 節。
 
-### 6.3 Victory Amps（通話裡的 Vactory）
+### 7.3 Victory Amps（通話裡的 Vactory）
 
 - **譜系（Emil 架構，意見）：** 跨譜系：三系都有，外加現代高增益線
 - **把握：** 高
@@ -124,7 +223,7 @@ Two-Rock 於 1999 年在美國加州由 Bill Krinard 與 Joe Mloganoski 創辦�
 
 Andertons 把 Victory 歸納為五個家族。Sheriff 是對 Plexi 的現代改寫，歸 Marshall。Copper 用四支 EL84，原廠寫聲音藍圖定於 1950 年代末英國，但不只是重做 AC 類音箱，歸 Vox 系。Duchess 把復古加州 clean 與 1960 年代英國 chime 放在一起，偏 Fender 系的角色但不是純複刻。The Jack 與 Guthrie Govan 合作，帶英國口味。The Kraken 是現代金屬高增益，已走出三個源頭主軸。
 
-### 6.4 DSM/Humboldt Dumblifier
+### 7.4 DSM/Humboldt Dumblifier
 
 - **譜系（Emil 架構，意見）：** Fender，經 Dumble ODS
 - **把握：** 高（歸 Dumble）
@@ -133,7 +232,7 @@ Andertons 把 Victory 歸納為五個家族。Sheriff 是對 Plexi 的現代改�
 
 Emil 稱它為 Dumbo，並認為它從 Fender 出發、再加上改進。這是 Emil 的意見；歷史上 ODS 確實從改裝 Fender blackface / Bassman 起家，但已長成獨立電路。Dumblifier 是對 1970 年代 ODS 的全類比模擬，不是真空管箱本體。本 repo 已有唯讀報告與 YAML；本檔不修改那些檔案。
 
-### 6.5 Tone King Imperial
+### 7.5 Tone King Imperial
 
 - **譜系（Emil 架構，意見）：** Fender（Rhythm = blackface，Lead = tweed）
 - **把握：** 高
@@ -142,7 +241,7 @@ Emil 稱它為 Dumbo，並認為它從 Fender 出發、再加上改進。這是 
 
 原廠說 Rhythm / Lead 可直接稱為 Blackface 與 Tweed。Combo 為 20W、2x6V6、cathode-biased、沒有負回授。與源頭的差異是把兩種美國聲線放進同一台，加上 Ironman II 衰減器與 Mid-Bite。同品牌 Royalist 走 Marshall / JTM45 方向，所以品牌本身也跨譜系，但 Imperial 這個型號明確走 Fender。Emil 庫存的是複製 MKII 前級的 Tri-tube Preamp。本 repo 既有報告曾將 Lead 標為「British-voiced（預估）」；本檔採原廠的 Tweed 說法，且不修改既有報告。
 
-### 6.6 Roland JC-22
+### 7.6 Roland JC-22
 
 - **譜系（Emil 架構，意見）：** 不套三系
 - **把握：** 高
@@ -151,7 +250,7 @@ Emil 稱它為 Dumbo，並認為它從 Fender 出發、再加上改進。這是 
 
 JC-22 是 Jazz Chorus 系列的小型電晶體立體聲 combo，不套進三條真空管譜系。JC-120 故意走電晶體，要的是穩定、高 headroom 的 clean。使用角色上像 Fender clean 平台，但角色相似不等於電路譜系。本 repo 已有唯讀報告與 YAML，並列為已擁有音箱。本檔不修改那些檔案。
 
-### 6.7 Magnatone（通話裡的 Magnetone）
+### 7.7 Magnatone（通話裡的 Magnetone）
 
 - **譜系（Emil 架構，意見）：** 跨譜系：Traditional 偏美國式，Master Collection 偏英國靈感
 - **把握：** 高（品牌辨識）
@@ -164,7 +263,7 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 
 現行官網沒有名為 Panther 的型號。名字最接近的是 Traditional 線的 Panoramic Stereo。Panther 是 Bad Cat 一款已停產的 35W 雙聲道箱，不屬 Magnatone。
 
-### 6.8 「Beckett」（最可能是 Bad Cat）
+### 7.8 「Beckett」（最可能是 Bad Cat）
 
 - **譜系（Emil 架構，意見）：** 若確實是 Bad Cat：跨譜系，起源近 Vox / Matchless
 - **把握：** 品牌辨識把握中；若按 Bad Cat 來歸譜則把握高
@@ -175,17 +274,17 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 
 若按 Bad Cat 來看：公司約 2000 年在南加州成立，早期請來 Matchless 共同創辦人 Mark Sampson 設計，初代 Black Cat、Cub 等型號走的是近 Vox AC30 / Matchless 的 EL84 路線。聽感偏 chime、鐘鳴感與英國式破音，適合獨立搖滾、roots、帶鈴鐺感的風格。後來的 Panther（35W、4x6V6）則明確跨過兩系：第一聲道是 12AX7 美國式，第二聲道是 EF86、較英國、較濃的破音，還有全局 Cut（近 Vox 的用法）。因此 Bad Cat 起源近 Vox 系，但品牌整體已跨譜系。這段只在「Beckett 若真的是 Bad Cat」的前提下成立。
 
-### 6.9 「Rationis」
+### 7.9 「Rationis」
 
 找不到名為 Rationis 的音箱品牌。這條不作猜測分類。若之後能補上正確拼法或網址，再回來補即可。
 
 ---
 
-## 7. 對照增補與排行榜品牌（摘要）
+## 8. 對照增補與排行榜品牌（摘要）
 
-以下品牌是為了對照 Emil 點名清單而補的，或出現在第 4 節排行榜聯集、前面還沒展開寫過的。譜系均依 Emil 的架構（意見）。聽感與代表型號見第 5 節總表。
+以下品牌是為了對照 Emil 點名清單而補的，或出現在第 4 節排行榜聯集、前面還沒展開寫過的。譜系均依 Emil 的架構（意見）。聽感、代表型號與真空管見第 6 節總表。
 
-### 7.1 對照增補的精品廠
+### 8.1 對照增補的精品廠
 
 - **Friedman（Marshall，把握高）：** Dave Friedman 從改 Marshall 起家。BE 聲道以他自己的 1968 年 50W Plexi（加 Variac，也就是 brown sound）為準。留下 Plexi 反應，但把增益加高、低頻收緊，並讓較低音量也能用 master 拿到破音。
 - **Matchless（Vox，把握高）：** DC-30 是精品界最常提到的 AC30 演化：EL84、cathode-biased、Channel 1 近似改過的 Top Boost。差異在於改過的 tone stack、相位反轉與 EF86 聲道。
@@ -197,7 +296,7 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 - **Cornford（偏 Marshall 的英國精品，把握中高）：** 約 1997 至 2013 年的英國精品廠，設計師是後來 Victory 的 Martin Kidd。Kidd 說 Victory MK Overdrive 是回應市場對 MK50 mk2 復刻的請求；與 Kotzen 合作的 RK100，則要喚起 1960 年代末英國搖滾頭。
 - **Soldano（Marshall 起源，已成獨立分支，把握高）：** 1987 年的 SLO-100 常被叫做加熱的 Marshall，但用的是新的五級前級，並成為後來許多美國高增益設計的參照。MetalShout 說：Soldano 寫下規則，Friedman 把它改到更適合現代舞台。
 
-### 7.2 排行榜上、前面還沒寫過的品牌
+### 8.2 排行榜上、前面還沒寫過的品牌
 
 以下只作簡短分類，沒有做與 Emil 點名清單同等深度的調研。
 
@@ -213,11 +312,11 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 
 ---
 
-## 8. Divided by 13 FTR 37 與 Two-Rock Studio Overdrive 比較
+## 9. Divided by 13 FTR 37 與 Two-Rock Studio Overdrive 比較
 
 整理自 Page [FTR 37 與 Studio Overdrive 比較](https://cursor.com/canvas/store-9ddc8436-6f56-4c38-85ef-f7927268d2a7/0765ac02-b055-448e-a9d0-d41678eaaa15)。價格與庫存會變；美國經銷價以 2026 年 12 月 1 日（台北時間）查詢為準。
 
-### 8.1 型號如何對上
+### 9.1 型號如何對上
 
 第一台的品牌名極可能是 Divided by 13（也寫成 ÷13 或 D13）被聽成 Deviation 13。該品牌現行產線裡的 FTR 機種只有 FTR 37，功率為 37 瓦，可切到 18 瓦；沒有 FTR-30，也沒有名為 Saver 的機種。最可信的解釋是「FTR thirty-seven」被聽成「FTR-30 Saver」。銀色外皮（Silver Tolex）是官方提供的塗裝之一，但較不像型號本身。
 
@@ -225,7 +324,7 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 
 額外背景：Two-Rock 於 2024 年 1 月收購 Divided by 13，兩家現在由同一個加州工作室手工製作，但電路與聲底仍屬不同產線。
 
-### 8.2 Divided by 13 FTR 37
+### 9.2 Divided by 13 FTR 37
 
 | 項目 | 內容 |
 |---|---|
@@ -248,7 +347,7 @@ Traditional Collection（如 Twilighter）是溫暖、清晰的美國式 combo�
 
 在 Emil 的三譜系架構裡（這是他的分類看法，不是廠商定義），FTR 37 不能歸入單一譜系。它是雙聲底設計：一邊偏 Marshall（經銷商與試聽都提到 JTM-45），一邊偏 Fender 清音與破音邊緣。功率級用四支 6V6 加真空管整流，更近 Fender 一路的功率級個性，而不是典型 Marshall 的 EL34。它也不屬 Vox 譜系：官方與主要經銷描述講的是美國與英國，且指明 Marshall，不是 AC30 那類 EL84 鈴聲。
 
-### 8.3 Two-Rock Studio Overdrive
+### 9.3 Two-Rock Studio Overdrive
 
 | 項目 | 內容 |
 |---|---|
@@ -270,7 +369,7 @@ Studio Overdrive 是 Two-Rock 較小台的平台，2026 年 NAMM 推出。官方
 
 在 Emil 的三譜系架構裡（同樣是他的分類看法），Studio Overdrive 歸 Fender 譜系。理由是：它沿用 Dumble Overdrive Special 的 cascading 架構，而 ODS 的起點是 1960 年代 Fender Bassman / blackface 電路，再加上可切換的過載階段。Two-Rock 早期機種就以 Dumble 為底，並加上殘響與效果迴路；後來也廣泛走高餘裕、近 Fender 的清音路線。Studio Overdrive 的特色在於：把這條譜系收進 35 瓦的精簡平台，加上新的 Tone Stack Bypass，並保留真空管緩衝迴路。它不屬 Marshall 或 Vox。
 
-### 8.4 面對面比較
+### 9.4 面對面比較
 
 若要一台機同時覆蓋獨立的 Marshall 與 Fender 聲底，並內建彈簧殘響，選 FTR 37。若要的是 Fender 譜系裡、Dumble 式 cascading lead，以及可把 delay、殘響放進迴路的真空管平台，選 Studio Overdrive。
 
@@ -303,7 +402,7 @@ Studio Overdrive 是 Two-Rock 較小台的平台，2026 年 NAMM 推出。官方
 
 ---
 
-## 9. 本 repo 的檔案慣例說明
+## 10. 本 repo 的檔案慣例說明
 
 檢查 `emilwu/Pedal-Research` 預設分支 `main`（2026-12-01）後的結果：
 
@@ -314,7 +413,7 @@ Studio Overdrive 是 Two-Rock 較小台的平台，2026 年 NAMM 推出。官方
 
 ---
 
-## 10. 參考來源
+## 11. 參考來源
 
 Pedal-Research 既有報告僅作起點對照，譜系判定以原廠與公開報導為準。
 
@@ -374,3 +473,30 @@ Pedal-Research 既有報告僅作起點對照，譜系判定以原廠與公開�
 - [How to Resurrect a Vintage Amp Brand](https://reverb.com/news/magnatone-how-to-resurrect-a-vintage-amplifier-brand-for-the-21st-century)（Reverb）
 - [Mark Sampson on Bad Cat and Matchless](https://www.guitarworld.com/gear/amps/bad-cat-mark-sampson-john-thompson-era-30-interview)（Guitar World）
 - [Bad Cat Panther 35W 1x12](https://www.musiciansfriend.com/amplifiers-effects/bad-cat-panther-35w-1x12-guitar-tube-combo-amp)（Musician's Friend）
+
+### 真空管規格（第 6 節總表「前級管／後級管」欄）
+
+以下為這次核對真空管支數時主要使用的原廠頁、手冊或較可靠來源。無法確認或來源衝突者已在表內標「未查證」（17 格），沒有用坊間改管清單去猜。
+
+- [What tubes are in my amp?](https://support.fender.com/hc/en-us/articles/42507659450779-What-tubes-are-in-my-amp)（Fender 官方管件說明；Deluxe Reverb、Twin Reverb、Bassman、Princeton）
+- [Two-Rock 官網](https://www.two-rock.com/) 與各型號手冊（Classic Reverb Signature、Bloomfield Drive、Studio Overdrive、Burnside）
+- [Imperial MK II](https://www.toneking.com/shop/amps/imperial-mk-ii/)（toneking.com；另核對 Tri-tube Preamp、Gremlin 官方頁）
+- [The Amp](https://milkmansound.com/products/the-amp)（milkmansound.com；Creamer 前級支數官網未列，標未查證）
+- [Suhr Badger](https://www.suhr.com/electronics/amplifiers/suhr-badger/)、[Suhr PT15](https://www.suhr.com/electronics/amplifiers/pt15/)；SL67 / Hombre 亦核對 suhr.com
+- [Divided by 13 FTR 37](https://dividedby13.com/amps/ftr-37/)、[AMW 39](https://dividedby13.com/amps/amw-39/)（官網列出管型，FTR 37 與 AMW 39 前級支數未完整列出）
+- [Victory Amps](https://www.victoryamps.com/) 各管機頭規格（Sheriff 22、VC35、V40、V30、VX；不含 V4 Class D 踏板機）
+- Vox 官方 AC15 C1 / AC30 Custom 規格（voxamps.com；手配線 HWR 系列管件不同，表內寫的是 C1 / Custom）
+- [Orange Rockerverb 50 MKIII](https://orangeamps.com/products/rockerverb-50-mkiii)（Dual Terror、Tiny Terror 亦核對 orangeamps.com）
+- [EVH 5150III 100W Head](https://evhgear.com/gear/amplifiers/head/5150iii-100w-head/2251000000)（Iconic 亦核對 evhgear.com）
+- [JC-22 官方頁](https://www.roland.com/us/products/jc-22/)（電晶體，無真空管）
+- [Soldano SLO-100 Classic](https://www.soldano.com/products/classic/amplifiers/slo-100-classic/)
+- Diezel D-Moll 官方規格；VH4 / Herbert 另參 Ultra Sound 等經銷規格
+- Magnatone 官方 Traditional / Master 頁（Twilighter、Super Fifty-Nine M-80、Super Fifteen、Baby M-80；Panoramic Stereo 管件未查證）
+- Blackstar 官方 HT-1R / HT-5R MKIII、St. James 50 6L6 規格
+- PRS 官方 / 管件表（Archon、MT15、Sonzera、DG Custom 30；HXDA 未查證）
+- Mesa/Boogie Mark IIC+、Dual Rectifier、Mark V、California Tweed 手冊或官方規格
+- Marshall Studio JTM、DSL 與常見 JTM45 / Plexi / JCM800 官方或原廠文件
+- Friedman 官方手冊（BE-100 Deluxe、Dirty Shirley、Small Box、Runt 20）
+- Ampeg SVT-CL、Portaflex / Heritage B-15 官方手冊
+- Bad Cat 現行 Black Cat / Cub 15 官方或一致的經銷規格；Panther 前級支數因 Musician's Friend 與 Soundpure 不一致，標未查證
+- Cornford、Bogner、Rationis，以及 Laney Iommi、Hiwatt DR103 前級：公開原廠規格不足或互相衝突，標未查證
