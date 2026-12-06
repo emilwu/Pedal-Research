@@ -1,10 +1,10 @@
 # 吉他喇叭單體 Survey（Speaker Unit）
 
-**版本:** 1.0  
+**版本:** 1.1  
 **更新日期:** 2026-12-06（台北時間）  
 **性質:** 跨品牌的喇叭單體調查筆記（不是單一器材報告，沒有對應 YAML spec）。  
 **對應 Page:** [吉他喇叭單體 Survey](https://cursor.com/canvas/store-9ddc8436-6f56-4c38-85ef-f7927268d2a7/45758942-429e-4149-8769-b894048f7ab1)  
-**本版範圍:** 只新增這一份 Markdown。沒有修改既有的 amp YAML spec 或 amp 報告。
+**本版範圍:** 1.1 增補 WGS Invader 65HV 與 Bogner 箱／combo 搭載。沒有修改既有的 amp YAML spec 或 amp 報告。
 
 ---
 
@@ -12,7 +12,7 @@
 
 Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 **Speaker Unit（喇叭單體）** 調查。這份調查分兩部分：
 
-- **A 表：通用／市售喇叭**（Celestion、Jensen、Eminence、WGS、EV、JBL、Weber、Fane 等，共 48 顆）。
+- **A 表：通用／市售喇叭**（Celestion、Jensen、Eminence、WGS、EV、JBL、Weber、Fane 等，共 49 顆）。
 - **B 表：品牌專用／OEM 標示喇叭**（Two-Rock TR12、Tone King 33、Roland JC-22 內建、Mesa C90、Matchless 等，共 20 項），每項盡量註明實際製造商，並標明這個資訊是官方確認還是二手來源。
 
 **規則：**
@@ -94,20 +94,21 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | A46 | Fane | Ascension A60 | （現行系列） | 60（目錄標 60） | 8／16 | 100 | 70–5000 | Alnico | 未分類（原廠描述不足） | 跨系 | A |
 | A47 | Fane | Ascension A30 | （現行系列） | 30 | 8／16 | 100 | 75–5000 | Alnico | Alnico 鐘鳴 | Vox | A |
 | A48 | Fane | Axiom AXA-12 | AXA12（舊款） | 100（AES） | 4／8／16 | 101 | 70–5500 | Alnico | 未分類（原廠描述不足） | 跨系 | B |
+| A49 | WGS | Invader 65HV | 源於 Green Beret／Invader 50（WGS 說法） | 65 | 8／16（4Ω 訂製） | 未查證 | 未查證（此頁未列 T-S 或頻響；WGS 文章說通常不公布頻響圖） | 通氣 50oz（材質頁面未標） | 英式復古暖 | Marshall | A |
 
 ### 3.2 聲音描述、搭配與備註
 
 | ID | 型號 | 聲音描述（出處已標明） | 常見搭配或使用處 | 備註／命名釐清 | 來源 |
 |---|---|---|---|---|---|
-| A01 | Vintage 30 | 原廠：細節豐富的複雜泛音、溫暖低頻、有名的豐厚人聲中頻、細節的高頻；1986 年為 Marshall Studio 15 開發，目標是用陶瓷磁鐵做出接近 Alnico 的聲音。 | Marshall 1960AV/BV；Victory MKX 112/212；Bogner 112CP；Bad Cat（衍生款）；Mesa（單賣） | V30 是縮寫俗稱，官方名稱 Vintage 30。Celestion 另有一顆叫 V-Type，是不同喇叭。Marshall 在 1960AV 頁標每顆 70W，Celestion 標 60W。 | [S01]、[S09]、[S58]、[S51]、[S52] |
-| A02 | G12M Greenback | 原廠：加強寬廣的中頻攻擊、收斂的高頻，和弦前衝、主奏沒有 fizz；低頻控制好。 | Marshall 1960AX/BX（G12M-25）；Vox AC30C2、AC15HW1；Bad Cat Cub；Divided by 13 1x12D（G12M）；Matchless HC-30 ESD 2x12 | 1965 年問世的 G12M，因背面綠色蓋子被叫 Greenback，現在原廠把 Greenback 放進產品名。 | [S02]、[S10]、[S58]、[S57]、[S56]、[S49]、[S48] |
-| A03 | G12M-65 Creamback | 原廠：familiar woody G12M 音色，但功率大；低頻更有力、溫暖人聲中頻、crunchy 上中頻、精緻高頻。 | Matchless C-30 212（與 G12H-75 搭配）；Victory MKX Creamback 版 112/212；Bogner 112C | 2011 年推出，是「Greenback 的大哥」（原廠說法），不是 1970 年代偶爾出現的奶油色後蓋 G12M。 | [S03]、[S10]、[S09]、[S46]、[S51]、[S52] |
-| A04 | G12H Anniversary | 原廠：強烈的低頻和有力的低中頻、攻擊性的上中頻、冷靜的高頻；常單獨用，或與 Blue/Gold 搭配，是精品音箱常用款。 | Divided by 13 1x12F／2x12F；Matchless HC-30 ESS（客製 G12H30）；WGS Reaper 是它的 drop-in 替代 | 為 70 週年再版的 G12H。與下面 Heritage G12H（55／75）不是同一顆。 | [S05]、[S33]、[S49]、[S47] |
+| A01 | Vintage 30 | 原廠：細節豐富的複雜泛音、溫暖低頻、有名的豐厚人聲中頻、細節的高頻；1986 年為 Marshall Studio 15 開發，目標是用陶瓷磁鐵做出接近 Alnico 的聲音。 | Marshall 1960AV/BV；Victory MKX 112/212；Bogner 112CP、112OT、212C／212OS／212CB、412ST／412SL（標準 V30）；Helios 212CH／412STH 與 Uberkab 的搭配之一；Bad Cat（衍生款）；Mesa（單賣） | V30 是縮寫俗稱，官方名稱 Vintage 30。Celestion 另有一顆叫 V-Type，是不同喇叭。Marshall 在 1960AV 頁標每顆 70W，Celestion 標 60W。 | [S01]、[S09]、[S58]、[S51]、[S52]、[S69]、[S70]、[S71]、[S72]、[S76] |
+| A02 | G12M Greenback | 原廠：加強寬廣的中頻攻擊、收斂的高頻，和弦前衝、主奏沒有 fizz；低頻控制好。 | Marshall 1960AX/BX（G12M-25）；Vox AC30C2、AC15HW1；Bad Cat Cub；Divided by 13 1x12D（G12M）；Matchless HC-30 ESD 2x12；Bogner Goldfinger 2x12（GB25，與 G12H30 搭配）；Helios 4x12 上排；Japan Limited 4x12（與 V30 交錯） | 1965 年問世的 G12M，因背面綠色蓋子被叫 Greenback，現在原廠把 Greenback 放進產品名。 | [S02]、[S10]、[S58]、[S57]、[S56]、[S49]、[S48]、[S69]、[S71]、[S73]、[S74] |
+| A03 | G12M-65 Creamback | 原廠：familiar woody G12M 音色，但功率大；低頻更有力、溫暖人聲中頻、crunchy 上中頻、精緻高頻。 | Matchless C-30 212（與 G12H-75 搭配）；Victory MKX Creamback 版 112/212；Bogner 112C；112CPL（零售頁把 Musette 的 G12-65M 寫成 G12M-65，未經官網確認）；Helios 212CH（與 V30 搭配） | 2011 年推出，是「Greenback 的大哥」（原廠說法），不是 1970 年代偶爾出現的奶油色後蓋 G12M。 | [S03]、[S10]、[S09]、[S46]、[S51]、[S52]、[S73]、[S78] |
+| A04 | G12H Anniversary | 原廠：強烈的低頻和有力的低中頻、攻擊性的上中頻、冷靜的高頻；常單獨用，或與 Blue/Gold 搭配，是精品音箱常用款。 | Divided by 13 1x12F／2x12F；Matchless HC-30 ESS（客製 G12H30）；WGS Reaper 是它的 drop-in 替代；Bogner 112OT-P／Atma 1x12（寫 G12H30）、112OL／112OL-P／Goldfinger 2x12（寫 G12H 或 G12H30；確切變體未查證） | 為 70 週年再版的 G12H。與下面 Heritage G12H（55／75）不是同一顆。 | [S05]、[S33]、[S49]、[S47]、[S71]、[S72]、[S73] |
 | A05 | Heritage G12H (55) / (75) | 原廠 2026 目錄只列規格與 Heritage 系列介紹（早期設計的重現），沒有逐顆聲音描述；(55) 與 (75) 指低頻共振。 | 未查證 | 分類沿用 G12H 家族；個別聲音描述原廠目錄未提供。 | [S09] |
 | A06 | G12H-75 Creamback | 原廠：G12H 的聲音加上 Creamback 的功率；低頻比 G12M-65 更緊，高頻更有衝擊；適合主奏，4x12 很大聲。 | Matchless C-30 212；Mesa 商店單賣 | — | [S04]、[S46]、[S39] |
 | A07 | G12H-150 Redback | 原廠：極高功率承受；低頻緊實受控、中頻細緻、高頻較放鬆；pedal/combo 下很多乾淨音色，接 100W 頭也可。 | 未查證 | 雖然是 G12H 命名，聲音描述偏乾淨與大餘裕，所以我分到 C6。 | [S09] |
 | A08 | Heritage G12M (55) | 原廠：附低頻共振 55Hz 的 bass cone，1970 年代中期音色、傳奇黑色後蓋；Paul Kossoff 與 T1511 連在一起。 | 未查證 | Blackback 是 1970 年代 Greenback 的後蓋顏色變體；Celestion 說三種顏色（Black/Grey/Cream）本質上都是 Greenback。 | [S09] |
-| A09 | G12T-75 | 原廠：龐大且受控的低頻、攻擊性中頻、柔化的高頻；為高增益設計；Yngwie Malmsteen、Joe Satriani 使用。 | Marshall 1960A/B（原廠頁寫 4×G12T-75） | — | [S06]、[S58] |
+| A09 | G12T-75 | 原廠：龐大且受控的低頻、攻擊性中頻、柔化的高頻；為高增益設計；Yngwie Malmsteen、Joe Satriani 使用。 | Marshall 1960A/B（原廠頁寫 4×G12T-75）；Bogner Uberkab 412STU（與 V30 交錯） | — | [S06]、[S58]、[S75]、[S77] |
 | A10 | Heritage G12-65 | 原廠：快速的 attack、低頻受控、精確的中頻與清脆高頻、aggressive crunch；1970 年代末為 4x12 設計。 | 未查證 | 與 G12M-65 Creamback 是兩顆不同喇叭（共振 85Hz vs 75Hz，頻響 80 vs 75）。 | [S08]、[S09] |
 | A11 | Neo Creamback | 原廠：與傳統 Creamback 同樣的低頻衝擊、溫暖人聲中頻與甜高頻，重量約一半，推到底有 race-car growl。 | 未查證 | — | [S09] |
 | A12 | Alnico Blue（目錄名 Blue） | 原廠：高頻光彩與閃亮、上中頻會唱、低中頻略凹、低頻圓潤；被推時有漂亮的音樂性壓縮。 | Vox AC30C2X、AC15HW1X；Divided by 13 2x12F（選配 G12 Blue）；早期 Marshall（銀色版 T652，用在 1962 Bluesbreaker） | T530 是原廠對 Vox AC15/AC30 搭載款的編號；Marshall 用的銀色塗裝版是 T652（原廠敘述）。 | [S07]、[S09]、[S57]、[S49] |
@@ -115,7 +116,7 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | A14 | Cream | 原廠：從 1W 到 90W 音箱都適用；平滑、精緻的中頻，細膩的高解析人聲。 | Mesa 商店單賣 | — | [S09]、[S39] |
 | A15 | Ruby | 原廠：Celestion Alnico 裡最溫暖，柔和高頻、平滑復古中頻；適合中功率 combo。 | 未查證 | — | [S09] |
 | A16 | Celestion 100 | 原廠：盛開的低頻、鈴聲般的鐘鳴高頻、甜美閃爍的 presence；英國手工，以 1936 年 G12／T530 為藍本。 | 未查證 | — | [S09] |
-| A17 | Classic Lead 80 | 原廠：低頻受控、高低頻之間的低中頻有衝擊、中頻攻擊強，高頻有輕微滾降，適合主奏。 | 未查證 | Mesa C90 與它的關係只在論壇看到（相近但不同），未查證。 | [S09] |
+| A17 | Classic Lead 80 | 原廠：低頻受控、高低頻之間的低中頻有衝擊、中頻攻擊強，高頻有輕微滾降，適合主奏。 | Bogner 112CPS 標準；Shiva 1x12 combo（說明書：約 2002 年 6 月前 8Ω，之後 16Ω） | Mesa C90 與它的關係只在論壇看到（相近但不同），未查證。 | [S09]、[S70]、[S72]、[S79] |
 | A18 | P12Q | 原廠：溫暖均衡、上中頻有咬感；適用 country、jazz 到搖滾藍調；常見於 Tweed Deluxe、Ampeg Jet、Gibson GA-20。 | Tweed Deluxe 類、Ampeg Jet、Gibson GA-20（原廠敘述） | — | [S11] |
 | A19 | P12R | 原廠：明亮有色彩、cut 與閃亮感好、容易破音；Tweed 時代低功率 combo 的經典選擇。 | Fender、Epiphone、Ampeg 早期低功率 combo（原廠敘述） | — | [S13] |
 | A20 | P12N | 原廠：高頻清澈、中頻透明、低頻有力而緊；過載時是明亮多彩的 crunch。 | Fender Tweed Twin（原廠敘述）；Two-Rock 創辦人也提到原型期用過 P12N | — | [S12]、[S43] |
@@ -147,6 +148,7 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | A46 | Ascension A60 | 原廠目錄描述只讀到片段，不歸類。 | 未查證 | 目錄總表把系列統稱 70W；單頁規格表寫 A60 為 60W。 | [S40] |
 | A47 | Ascension A30 | 原廠：經典復古吉他音色、Alnico 鐘鳴、細緻高頻。 | 未查證 | 與 Vox 的連結是我依 Alnico 與「復古」描述的歸類，不是原廠說法。 | [S40] |
 | A48 | Axiom AXA-12 | 只有規格摘要。 | 未查證 | 舊款；現行 Fane 目錄為 Ascension 系列。 | [S41] |
+| A49 | Invader 65HV | 原廠：源於 Green Beret 與 Invader 50 譜系，保留前代的 rock and roll 個性，但提高功率，並用通氣 50oz 磁鐵換來更高 SPL 與散熱；描述為中頻複雜、高頻順滑閃爍、低頻存在感強，對演奏動態很敏感。 | 未查證 | 只列 65HV 一列。Invader 50 是前代：官網寫 50W，是 Green Beret 較甜、較 cream 的版本，並公布 SPL 99.03 dB 與 T-S（Fs 82.67Hz 等）。65HV 官網沒列靈敏度與頻響，不能沿用 50 的數字。 | [S66]、[S67]、[S68] |
 
 ---
 
@@ -165,7 +167,7 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | B07 | Matchless | HC-30 ESD 2x12 箱 | Celestion G12H30 客製 + G12M Greenback（零售頁） | 二手 | 60（箱） | 4（箱） | 未查證 | 未查證 | 陶瓷 | 英式緊實低頻 | Vox | C |
 | B08 | Matchless | C-30 212 combo | Celestion G12H-75 Creamback + G12M-65 Creamback（原廠） | 官方 | 75 + 65 | 8 + 8，並聯 4Ω | 97–100（依兩顆） | 70–5000／75–5000 | 陶瓷 | 英式緊實低頻 | Vox | A |
 | B09 | Mesa/Boogie | Celestion Custom 90（C90／Black Shadow／MC-90） | Celestion（英國製，Mesa 獨佔） | 官方（Mesa） | 90 | 8／16 | 99 | 80–5000 | 陶瓷 50oz | 英式中頻前衝 | 跨系 | A |
-| B10 | Bogner | 112CP／112C 擴充箱 | Celestion Vintage 30 16Ω（112CP）；Creamback 65（112C） | 二手（零售頁） | 60（112CP）；65（112C） | 16（112CP） | 見 A 表 | 見 A 表 | 陶瓷 | 英式中頻前衝 | 跨系 | C |
+| B10 | Bogner | 各箱／combo 搭載（市售 Celestion；無查到自家型號） | Celestion（V30、G12M-65、G12H／G12H30、G12M Greenback／GB25、Classic Lead 80、G12T-75 等，見 A 表） | 二手（授權代理商／零售商；Bogner 官網本次無法讀取） | 見 A 表與各箱額定 | 常見 8 或 16（依箱） | 見 A 表 | 見 A 表 | 陶瓷（依搭載） | 英式中頻前衝 | 跨系 | C |
 | B11 | Dr. Z | Z-12 | Dr. Z 與 Eminence 合作設計 | 官方（Dr. Z） | 未查證 | 8 | 未查證 | 未查證 | 陶瓷 | 未分類（原廠描述不足） | Fender | A |
 | B12 | Magnatone | Custom 12" Ceramic | WGS（Guitar World／零售頁說法） | 二手 | 未查證 | 8（Twilighter 輸出 8Ω） | 未查證 | 未查證 | 陶瓷 | 未分類（原廠描述不足） | Fender、跨系 | B |
 | B13 | Magnatone | Super Fifty-Nine 用 ET90 | WGS ET90 | 二手（Guitar World） | 未查證 | 未查證 | 未查證 | 未查證 | 未查證 | 未分類（原廠描述不足） | Marshall、跨系 | B |
@@ -190,7 +192,7 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | B07 | Matchless HC-30 ESD 2x12 箱 | 混搭。 | Matchless HC-30 搭配 2x12 ESD | — | [S48] |
 | B08 | Matchless C-30 212 combo | 兩顆不同喇叭並聯。 | Matchless C-30 2x12 combo | 這是 combo，不是 HC-30 頭配箱。 | [S46]、[S03]、[S04] |
 | B09 | Mesa/Boogie Celestion Custom 90（C90／Black Shadow／MC-90） | Mesa 說明：低頻緊實受控、豐富的高低頻與低中頻、有權威的中頻攻擊、強勢又不刺耳的高頻；適合開放背與 ported 箱。 | Mesa 開放背箱、Widebody 封閉箱 | Mesa 自己說它常被稱 Black Shadow 或 MC-90。Fs 85Hz。 | [S39] |
-| B10 | Bogner 112CP／112C 擴充箱 | 依 V30／Creamback。 | Bogner Ecstasy 配箱 | — | [S52] |
+| B10 | Bogner 各箱／combo 搭載（市售 Celestion；無查到自家型號） | 多數標準搭載是 V30 或 V30 混搭；不是單一聲底，細節見 used 與 A 表。 | 112CP：V30 16Ω 60W。112C：G12M-65 Creamback。112CPL（配 Ecstasy 3534）：Musette 寫 G12-65M，Music Plant 寫成 G12M-65 Creamback（對應未經官網確認）。112CPS（配 Shiva）：Classic Lead 80 16Ω。112OT：V30 8Ω；112OT-P／Atma 1x12：G12H30 8Ω；112OL／112OL-P：G12H 30W 8Ω。212C／212OS／212CB 標準：2×V30 120W 8Ω（Oversized 212C 可選開放背）。212CH（Helios）：V30 + Creamback 65，8Ω。212 Goldfinger（212GFO）：對角安裝 G12H30 + Greenback 25，50W 8Ω（不適 Goldfinger 90）。412ST／412SL 標準：4×V30 240W 16Ω；Japan Limited：V30 與 Greenback 25 上下交錯。412STH／412SLH（Helios）：上排兩顆 Greenback、下排兩顆 V30。Uberkab 412STU：V30 與 G12T-75 交錯 X 排列（零售頁對 8Ω／16Ω、功率數字不一致）。Shiva 1x12 combo：Classic Lead 80（說明書：約 2002 年 6 月前 8Ω，之後 16Ω）。 | 沒查到 Bogner 自家型號或已證實的客製規格單體。4x10 開放箱 EGM 寫 custom Eminence，型號未查證，後來零售也見過 Weber，不能當成固定單體。G12H／G12H30 對應哪一個 Celestion 變體未查證。Bogner 官網 bogneramplification.com 本次無法讀取（bot 牆），以上來自授權代理商、代管規格表與零售頁。 | [S52]、[S69]、[S70]、[S71]、[S72]、[S73]、[S74]、[S75]、[S76]、[S77]、[S78]、[S79] |
 | B11 | Dr. Z Z-12 | 未查證 | Z-Lux、Cure；Dr. Z 箱選配 | Dr. Z 頁面說是客製 12 吋陶瓷喇叭。 | [S53] |
 | B12 | Magnatone Custom 12" Ceramic | Magnatone 行銷詞：custom-voiced。 | Twilighter、Traditional 1x12 箱 | Magnatone 官網寫 Custom 12" Ceramic Magnet，沒寫廠商。 | [S54] |
 | B13 | Magnatone Super Fifty-Nine 用 ET90 | 未查證 | Super Fifty-Nine 2x12 | ET90 規格我沒讀到 WGS 頁。 | [S55] |
@@ -224,6 +226,8 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 | Eminence「Red Coat」系列 | Eminence 的 Governor 屬 Redcoat(s) 系列；Legend EM12 屬 Legend 系列，不是 Red Coat；Swamp Thang 屬 Patriot 系列。Wizard、Private Jack 屬 Red Coat 是零售頁與搜尋摘要的說法，我沒逐頁驗證。Cannabis Rex（大麻纖維錐盆）也是零售頁標 Patriot。 | [S25][S24][S23][S26][S28][S27] |
 | Jensen Tornado／Blackbird | 兩者都是 Jensen Jet 系列：Tornado 用釹磁鐵，Blackbird 用 Alnico。 | [S18][S19] |
 | Tone King 33 | Tone King 官網把 Imperial MKII 的喇叭寫成「Custom 12" 8Ω 陶瓷磁鐵 'Tone King 33'，Eminence 製」。型號 33 與 Eminence 公開型號的對照，我沒找到官方資料。 | [S44] |
+| Invader 65HV／Invader 50 | 都是 WGS 型號。65HV 官網寫源於 Green Beret 與 Invader 50 譜系，65W，8／16Ω（4Ω 訂製），通氣 50oz 磁鐵；官網此頁沒列靈敏度、頻響或 T-S。Invader 50 是前代（50W），官網有 SPL 99.03 dB 與 T-S，這些數字不能沿用到 65HV。 | [S66][S67][S68] |
+| Bogner 箱的喇叭 | 目前查到的 Bogner 箱／combo 都是市售 Celestion（V30、Creamback、G12H／G12H30、Greenback、Classic Lead 80、G12T-75 等），沒查到 Bogner 自家型號。112CPL 的 G12-65M 被零售頁寫成 G12M-65 Creamback，未經官網確認。G12H／G12H30 對應哪一個 Celestion 變體未查證。 | [S69][S70][S71][S52][S78] |
 
 ---
 
@@ -262,7 +266,12 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 - Celestion Heritage 目錄裡一顆 20W／96dB／75–5000Hz 的喇叭，我沒能從 PDF 文字確認它的型號名稱，所以沒列入。
 - Fane 現行 Ascension 系列的聲音描述；Hiwatt 用 Fane 只有論壇。
 - EV EVM12L：磁鐵材質、原廠聲音描述。JBL D120F：JBL 現行官方規格頁。
-- Boss Katana、Bad Cat 專用 Celestion、Bogner、Victory、Vox、Marshall 的資料只有搜尋摘要或零售頁，標為 B／C。
+- Boss Katana、Bad Cat 專用 Celestion、Victory、Vox、Marshall 的資料只有搜尋摘要或零售頁，標為 B／C。
+- WGS Invader 65HV：靈敏度、頻響、磁鐵材質；官網此頁沒列 T-S。Invader 50 有 SPL 99.03 dB，不能沿用。
+- Bogner 官網 bogneramplification.com 本次無法讀取（bot 牆）；箱體搭載資料來自授權代理商、代管規格表與零售頁，查證等級 C。
+- Bogner 112CPL 的 G12-65M 與 G12M-65 Creamback 的官方對應；G12H／G12H30 是哪一個 Celestion 變體。
+- Bogner 4x10 開放箱：EGM 寫 custom Eminence，型號未查證；後來零售也見過 Weber。
+- Bogner Uberkab 的阻抗與功率：零售頁有 8Ω／16Ω 與不同瓦數，未從官網確認。
 
 ---
 
@@ -335,6 +344,20 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 - [S63] Pedal-Research：tone_king_imperial_mkii_report.md（repo）：https://github.com/emilwu/Pedal-Research/blob/main/shared/equipment_database/amps/reports/tone_king_imperial_mkii_report.md
 - [S64] Pedal-Research：roland_jc22_report.md（repo）：https://github.com/emilwu/Pedal-Research/blob/main/shared/equipment_database/amps/reports/roland_jc22_report.md
 - [S65] Pedal-Research：amp_lineages_classification.md（repo，Emil 的三源頭框架）：https://github.com/emilwu/Pedal-Research/blob/main/shared/equipment_database/amps/reports/amp_lineages_classification.md
+- [S66] WGS Invader 65HV（原廠）：https://wgsusa.com/products/wgs-invader-65hv-65-watts
+- [S67] WGS Invader 50（原廠）：https://wgsusa.com/products/12-invader-50-50-watts
+- [S68] WGS：What Guitar Speaker Frequency Response Charts Really Mean（原廠）：https://wgsusa.com/blogs/news/what-guitar-speaker-frequency-response-charts-really-mean
+- [S69] Musette Japan：Bogner Cabinets／412SL、112CPL、112CPS（授權代理商）：http://www.musette-japan.com/bogner_contents/products/cabinets/
+- [S70] Bogner 1x12 規格表 PDF（Musette 代管，標 BOGNER AMPLIFICATION）：http://www.musette-japan.com/bogner_contents/pdf/spec/1x12specs.pdf
+- [S71] Bogner 2x12 規格表 PDF（Musette 代管，標 BOGNER AMPLIFICATION）：http://www.musette-japan.com/bogner_contents/pdf/spec/2x12specs.pdf
+- [S72] EGM Distribution：Bogner 112 Cabinets（授權代理商）：https://www.egm.net.au/Brands-Bogner-112-Cabinets.htm
+- [S73] EGM Distribution：Bogner 212 Cabinets（授權代理商）：https://www.egm.net.au/Brands-Bogner-212-Cabinets.htm
+- [S74] EGM Distribution：Bogner 410 & 412 Cabinets（授權代理商）：https://www.egm.net.au/Brands-Bogner-410-412-Cabinets.htm
+- [S75] Extreme Guitars：Bogner Amp Cabinets（授權零售商，含 Uberkab）：https://www.extreme-guitars.com/Bogner-Amplifiers/Bogner-Amp-Cabinets.htm
+- [S76] Musamaailma：Bogner 412ST（零售商）：https://www.musamaailma.fi/en/bogner-412st-straight-4x12-guitar-cabinet
+- [S77] Musamaailma：Bogner 412STU Uberkab（零售商）：https://www.musamaailma.fi/en/bogner-412stu-uberkab-x-pattern-straight-4x12-guitar-cabinet
+- [S78] MUSIC PLANT：Bogner 112CPL（零售商）：https://www.music-plant.com/webshop/products/detail.php?product_id=65270
+- [S79] Bogner Shiva Amp Owner's Manual（Synergy Guitars 代管說明書）：http://www.synergyguitars.com/Bogner-Amplifiers/Bogner-Shiva-Amp-Manual.htm
 
 ---
 
