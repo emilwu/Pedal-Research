@@ -231,8 +231,8 @@ Emil 要把「Amp = Amp Head + Cab」拆開，在 Cab 這一側做更精確的 *
 
 ### 6.1 已查證的事實
 
-- **Tone King Imperial MKII 音箱：** 官網寫 20W、1×12、喇叭是 Eminence 製的 8Ω 陶瓷磁鐵 Tone King 33；功率、靈敏度、頻響 Tone King 沒公布。[S44]
-- **repo 裡的 Imperial 報告提醒：** `tone_king_imperial_mkii_report.md` 寫的是 Imperial Tri-tube **Preamp 踏板**（內建 Zero Watt Power Amp 與 IR），那一台沒有實體喇叭。如果 Emil 說的 Imperial MKII 是**音箱 combo**，才有 Tone King 33 這顆喇叭；請 Emil 確認兩者各有幾台、報告要不要拆。[S63]
+- **Tone King Imperial MKII（前級效果器）：** Emil 手上的 Imperial MKII 是 Imperial Tri-tube **Preamp 踏板**（內建 Zero Watt Power Amp 與 IR／cab sim），不是 combo 音箱，所以**沒有實體喇叭**，不列入喇叭單體比較；他目前透過它的 cab sim 接耳機使用（Emil 於 2026-12-06 確認）。[S63]
+- **附註：** Tone King 另有 Imperial MKII combo 音箱，官網寫 20W、1×12、喇叭是 Eminence 製的 8Ω 陶瓷磁鐵 Tone King 33；這是另一台產品，不是 Emil 用的那台。[S44]
 - **Roland JC-22：** 兩顆 Roland 客製 6.5 吋，30W 立體聲；廠商與電氣規格未公布，所以放不進 A 表的比較。[S45][S64]
 - **Emil 正在考慮的四台頭，各家「自家喇叭」：**
   - Victory MKX：自家箱用 Celestion Vintage 30（60W／16Ω，112；212 為兩顆 120W），或 Creamback（G12M-65）版。[S51]
